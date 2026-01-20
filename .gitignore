@@ -1,0 +1,4 @@
+config.json
+session.json
+process_mails/emails.txt
+process_mails/emailCred.py
